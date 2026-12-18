@@ -1,17 +1,26 @@
+## version 0.0.10 - 2026-12-18
+
+- bump the included components to phpxmlrpc 4.11.7, phpxmlrpc-extras 1.0.1. You can find the fixes in those project's
+  respective NEWS files.
+
+- rebase the container on Ubuntu 26.04 Resolute
+
+
 ## version 0.0.9 - 2025-11-12
 
-- bump the included components to phpxmlrpc 4.11.5, phpjsonrpc 1.0.1. You can find the fixes in that project's
+- bump the included components to phpxmlrpc 4.11.5, phpjsonrpc 1.0.1. You can find the fixes in those project's
   respective NEWS files.
+
 
 ## version 0.0.8 - 2025-10-31
 
-- bump the included components to phpxmlrpc 4.11.3, phpjsonrpc 1.0.0. You can find the fixes in that project's
+- bump the included components to phpxmlrpc 4.11.3, phpjsonrpc 1.0.0. You can find the fixes in those project's
   respective NEWS files.
 
 
 ## version 0.0.7 - 2025-10-9
 
-- bump the included components to phpxmlrpc 4.11.3. You can find the fixes in that project's respective NEWS files.
+- bump the included components to phpxmlrpc 4.11.3. You can find the fixes in that project's NEWS files.
 
 - Rebase the container on Ubuntu 24.04 Noble, using PHP 8.3
 

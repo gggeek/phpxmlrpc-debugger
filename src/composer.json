@@ -2,12 +2,10 @@
   "name": "phpxmlrpc/debugger",
   "description": "Pulling together all the different phpxmlrpc packages to provide a batteries-included debugger and demo server",
   "require": {
-    "phpxmlrpc/phpxmlrpc": "^4.11.4",
-    "phpxmlrpc/jsonrpc": "^1.0.0",
-    "phpxmlrpc/extras": "^1.0.0"
+    "phpxmlrpc/phpxmlrpc": "^4.11.7",
+    "phpxmlrpc/jsonrpc": "^1.0.1",
+    "phpxmlrpc/extras": "^1.0.1"
   },
-  "minimum-stability": "beta",
-  "prefer-stable": true,
   "config": {
     "preferred-install": {
       "phpxmlrpc/phpxmlrpc": "source",
