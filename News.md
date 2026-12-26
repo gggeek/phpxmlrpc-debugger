@@ -1,9 +1,12 @@
-## version 0.0.11 - 2026-12-26
+## version 0.10.1 - 2026-12-26
 
 - bump the included components to phpxmlrpc 4.11.8. You can find the fixes in that project's NEWS files.
 
+Note: the previous version was mistakenly numbered `0.10.0` instead of `0.0.10`. That should not have any effect
+on usage; there were no major changes in it compared to previous releases.
 
-## version 0.0.10 - 2026-12-18
+
+## version 0.10.0 - 2026-12-18
 
 - bump the included components to phpxmlrpc 4.11.7, phpxmlrpc-extras 1.0.1. You can find the fixes in those project's
   respective NEWS files.
